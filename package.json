@@ -1,6 +1,6 @@
 {
   "name": "todoist-wrapper",
-  "version": "4.20261225052317",
+  "version": "4.20261226051934",
   "description": "Electron Wrapper for Todoist",
   "main": "dist/main.js",
   "type": "module",
